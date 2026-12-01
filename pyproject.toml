@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools<82"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+exclude = ["saved_data"]  # exclude packages matching these glob patterns (empty by default)
+
+[project]
+name = "SolHAR"
+version = "0.0.1"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "tqdm",
+    "tensorboard",
+    "numpy<=1.26.4",
+    "matplotlib",
+    "scikit-learn",
+    "pandas",
+    "scipy",
+    "einops==0.3.2",
+    "seaborn",
+    "pyyaml"
+]
