@@ -1,5 +1,5 @@
 # Learning with Batteryless Sensors: Rethinking AI for Energy-Driven Data
-IEEE ACCESS Paper [Submitted PDF](./manuscript.pdf)
+IEEE ACCESS [Paper](./manuscript.pdf)
 
 ![intro_figure](./intro_fig.svg)
 
